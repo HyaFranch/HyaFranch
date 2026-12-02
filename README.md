@@ -7,7 +7,7 @@
   <img src="https://img.shields.io/badge/discord-hyafranch__-0d1117?style=flat-square&logo=discord&logoColor=7aa2f7" alt="Discord: hyafranch_" />
 </p>
 
-<img align="right" width="220" src="https://i.pinimg.com/originals/32/fa/4f/32fa4fbb78e62a27768a3825ff03417d.gif" alt="anime gif" />
+<p align="center"><img width="260" src="https://i.pinimg.com/originals/32/fa/4f/32fa4fbb78e62a27768a3825ff03417d.gif" alt="anime gif" /></p>
 
 ### `~/about`
 
@@ -21,7 +21,6 @@ now      → building zyv.lol
 contact  → discord: hyafranch_
 ```
 
-<br clear="right" />
 
 <p align="center"><img src="assets/divider.svg" width="70%" alt="" /></p>
 
