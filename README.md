@@ -68,7 +68,7 @@ contact  → discord: hyafranch
   <img height="165" src="https://github-readme-stats.shion.dev/api/top-langs/?username=hyafranch&layout=compact&count_private=true&hide_border=true&bg_color=0d1117&title_color=a78bfa&text_color=c9d1d9" alt="Top languages" />
 </p>
 <p align="center">
-  <img src="https://streak-stats.demolab.com/?user=hyafranch&hide_border=true&background=0D1117&ring=A78BFA&fire=7AA2F7&currStrNum=F4F4F8&sideNums=F4F4F8&currStrLabel=A78BFA&sideLabels=C9D1D9&dates=8B8B9E&stroke=30363D" alt="GitHub streak" />
+ <img src="https://streak-stats.demolab.com/?user=hyafranch&hide_border=true&background=0D1117&ring=A78BFA&fire=7AA2F7&currStrNum=A78BFA&sideNums=F4F4F8&currStrLabel=A78BFA&sideLabels=C9D1D9&dates=8B8B9E&stroke=30363D" alt="GitHub streak" />
 </p>
 
 <p align="center">
