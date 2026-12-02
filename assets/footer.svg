@@ -1,0 +1,5 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1200" height="80" viewBox="0 0 1200 80" role="img" aria-label="thanks for stopping by">
+<defs><linearGradient id="f" x1="0" x2="1"><stop offset="0" stop-color="#7aa2f7" stop-opacity="0"/><stop offset="0.5" stop-color="#a78bfa"/><stop offset="1" stop-color="#7aa2f7" stop-opacity="0"/></linearGradient></defs>
+<rect width="1200" height="80" rx="14" fill="#0a0a12"/><rect x="200" y="0" width="800" height="1.5" fill="url(#f)"/>
+<text x="600" y="47" text-anchor="middle" font-family="JetBrains Mono, ui-monospace, SFMono-Regular, Menlo, Consolas, monospace" font-size="16" fill="#9a9ab0" letter-spacing="2">thanks for stopping by <tspan fill="#a78bfa">· see you in the next commit</tspan><tspan fill="#a78bfa">_<animate attributeName="opacity" values="1;0;1" dur="1s" calcMode="discrete" repeatCount="indefinite"/></tspan></text>
+</svg>
