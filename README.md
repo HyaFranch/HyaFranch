@@ -4,7 +4,7 @@
 
 <p align="center">
   <a href="https://zyv.lol"><img src="https://img.shields.io/badge/zyv.lol-0d1117?style=flat-square&logo=googlechrome&logoColor=a78bfa" alt="zyv.lol" /></a>
-  <img src="https://img.shields.io/badge/discord-hyafranch__-0d1117?style=flat-square&logo=discord&logoColor=7aa2f7" alt="Discord: hyafranch_" />
+  <img src="https://img.shields.io/badge/discord-hyafranch_-0d1117?style=flat-square&logo=discord&logoColor=7aa2f7" alt="Discord: hyafranch" />
 </p>
 
 <p align="center"><img width="260" src="https://i.pinimg.com/originals/32/fa/4f/32fa4fbb78e62a27768a3825ff03417d.gif" alt="anime gif" /></p>
@@ -18,7 +18,7 @@ Most of my time goes into TypeScript and Next.js lately, mainly [**zyv.lol**](ht
 ```txt
 focus    → web dev · games · automation · security · ai tools
 now      → building zyv.lol
-contact  → discord: hyafranch_
+contact  → discord: hyafranch
 ```
 
 
@@ -58,7 +58,6 @@ contact  → discord: hyafranch_
 | [**zyv.lol**](https://zyv.lol) | My bio-link platform: profiles, widgets, themes and a store. | `Next.js` `TypeScript` |
 | [**hyaadposter**](https://github.com/HyaFranch/hyaadposter) | Roblox Rolimons trade-ad poster and automation tool. | `JavaScript` |
 | [**hyaadposter-android**](https://github.com/HyaFranch/hyaadposter-android) | Android build of HyaAdPoster. | `JavaScript` |
-| [**hyaluaus**](https://github.com/HyaFranch/hyaluaus) | Roblox Lua scripts: emotes and GUIs. | `Lua` |
 
 <p align="center"><img src="assets/divider.svg" width="70%" alt="" /></p>
 
